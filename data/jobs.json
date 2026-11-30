@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-29T00:59:18.137Z",
+  "updated": "2026-11-30T01:45:23.945Z",
   "setupNeeded": false,
   "message": null,
   "rankedBy": "claude-subscription",
   "criteria": "3-5 yrs · $110k+ · Melbourne",
   "jobs": [
     {
-      "title": "RF Engineer",
-      "company": "Downer",
+      "title": "Telecommunications Project Engineer | Rail LTE | Perth",
+      "company": "HRG RECRUITMENT",
       "location": "Melbourne, Melbourne Region",
-      "salary": "~$115–140k",
+      "salary": "~$120–150k",
       "salaryEstimated": true,
       "experience": null,
-      "url": "https://www.adzuna.com.au/details/5945454242?utm_medium=api&utm_source=1bc3321f",
-      "score": 92,
-      "reason": "Direct RF Engineer role on 4G/5G IBC/DAS design in Melbourne at Downer; exact target role.",
+      "url": "https://www.adzuna.com.au/details/5954386044?utm_medium=api&utm_source=1bc3321f",
+      "score": 80,
+      "reason": "Telecommunications Project Engineer on Rail LTE, with radio network and mobile infrastructure delivery work. It is a Perth project, so there is a location risk.",
       "source": "Adzuna",
-      "posted": "2026-10-29T19:26:29Z"
+      "posted": "2026-11-06T02:09:54Z"
     },
     {
-      "title": "Senior Telecommunications Engineer",
-      "company": "WSP",
+      "title": "Systems Engineer",
+      "company": "BAE Systems",
       "location": "Melbourne, Melbourne Region",
-      "salary": "~$130–160k",
+      "salary": "~$120–150k",
       "salaryEstimated": true,
       "experience": null,
-      "url": "https://www.adzuna.com.au/details/5969164453?utm_medium=api&utm_source=1bc3321f",
-      "score": 70,
-      "reason": "Senior Telecommunications Engineer at WSP in Melbourne; strong telecom fit, though 'Senior' level and experience requirement are unconfirmed.",
+      "url": "https://www.adzuna.com.au/details/5975691526?utm_medium=api&utm_source=1bc3321f",
+      "score": 68,
+      "reason": "Defence Systems Engineer at BAE Systems, which can be based in Melbourne. Defence mission systems link to comms, but the ad doesn't say whether it is RF.",
       "source": "Adzuna",
-      "posted": "2026-11-18T02:27:11Z"
+      "posted": "2026-11-23T13:56:30Z"
     },
     {
       "title": "Defence Systems Engineers",
@@ -40,22 +40,9 @@
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5963140972?utm_medium=api&utm_source=1bc3321f",
       "score": 66,
-      "reason": "Defence Systems Engineer at C4i in Melbourne; defence communications/mission systems link, mid-level plausible.",
+      "reason": "Defence Systems Engineer at C4i Solutions, working on C4I and communications for defence and emergency services. Relevant to comms systems, with an unstated level.",
       "source": "Adzuna",
       "posted": "2026-11-13T00:13:22Z"
-    },
-    {
-      "title": "Systems Engineer",
-      "company": "BAE Systems",
-      "location": "Melbourne, Melbourne Region",
-      "salary": "~$120–150k",
-      "salaryEstimated": true,
-      "experience": null,
-      "url": "https://www.adzuna.com.au/details/5975691526?utm_medium=api&utm_source=1bc3321f",
-      "score": 62,
-      "reason": "BAE Systems Systems Engineer, defence-related and Melbourne-based option; RF/comms relevance is unconfirmed.",
-      "source": "Adzuna",
-      "posted": "2026-11-23T13:56:30Z"
     },
     {
       "title": "System Engineer",
@@ -65,8 +52,8 @@
       "salaryEstimated": false,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5981941065?utm_medium=api&utm_source=1bc3321f",
-      "score": 60,
-      "reason": "Systems Engineer at Triple Zero Victoria, an emergency services communications environment; salary just above the floor.",
+      "score": 62,
+      "reason": "System Engineer at Triple Zero Victoria, an emergency services communications and dispatch organisation. The ad reads as infrastructure, so the radio link is moderate. It meets the salary floor.",
       "source": "Adzuna",
       "posted": "2026-11-29T03:58:23Z"
     },
@@ -74,12 +61,12 @@
       "title": "Systems Engineer",
       "company": "EOS Defence Systems Pty",
       "location": "Hume Area, Melbourne Region",
-      "salary": "~$120–145k",
+      "salary": "~$115–140k",
       "salaryEstimated": true,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5971867551?utm_medium=api&utm_source=1bc3321f",
-      "score": 55,
-      "reason": "Systems Engineer at EOS Defence Systems covering multidisciplinary integration and verification; defence link, possibly electro-optical rather than RF.",
+      "score": 58,
+      "reason": "Defence Systems Engineer covering multidisciplinary integration and verification. It is relevant to defence, with no direct RF content visible.",
       "source": "Adzuna",
       "posted": "2026-11-20T03:54:22Z"
     },
@@ -91,8 +78,8 @@
       "salaryEstimated": true,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5981924747?utm_medium=api&utm_source=1bc3321f",
-      "score": 48,
-      "reason": "Mid-level Electronics Engineer in Port Melbourne; adjacent hardware discipline an RF engineer could credibly move into.",
+      "score": 50,
+      "reason": "Mid-level Electronics Engineer doing PCB design and test. It is an adjacent hardware discipline an RF engineer could move into. No salary is listed.",
       "source": "Adzuna",
       "posted": "2026-11-29T03:44:29Z"
     },
@@ -104,8 +91,8 @@
       "salaryEstimated": false,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5969162351?utm_medium=api&utm_source=1bc3321f",
-      "score": 42,
-      "reason": "Control Systems Engineer at a defence laser startup; defence-related but a different discipline, salary at the floor.",
+      "score": 44,
+      "reason": "Control Systems Engineer at a defence laser startup, with a salary range at the floor. It is adjacent defence engineering, but not RF.",
       "source": "Adzuna",
       "posted": "2026-11-18T02:25:54Z"
     }
