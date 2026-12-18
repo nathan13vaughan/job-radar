@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:18:19.633Z",
+  "updated": "2026-12-18T23:16:46.135Z",
   "setupNeeded": false,
   "message": null,
   "rankedBy": "claude-subscription",
@@ -13,8 +13,8 @@
       "salaryEstimated": true,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5998117490?utm_medium=api&utm_source=1bc3321f",
-      "score": 88,
-      "reason": "RAN integration/optimisation across 3G/4G/5G is directly radio network engineering in Melbourne.",
+      "score": 92,
+      "reason": "RAN integration/optimisation across 3G/4G/5G, directly on-target radio network engineering",
       "source": "Adzuna",
       "posted": "2026-12-11T03:51:32Z"
     },
@@ -26,8 +26,8 @@
       "salaryEstimated": true,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5996343162?utm_medium=api&utm_source=1bc3321f",
-      "score": 85,
-      "reason": "Wireless telecommunications network engineer on rail project (SRLE), strong radio/comms fit.",
+      "score": 88,
+      "reason": "Wireless telecommunications network engineer on rail project (SRLE), strong radio/comms fit",
       "source": "Adzuna",
       "posted": "2026-12-10T05:12:58Z"
     },
@@ -40,7 +40,7 @@
       "experience": null,
       "url": "https://www.adzuna.com.au/details/6007708010?utm_medium=api&utm_source=1bc3321f",
       "score": 78,
-      "reason": "L3Harris network planning engineering role, likely radio/comms network planning.",
+      "reason": "Network planning engineering at L3Harris, radio/comms and defence-related",
       "source": "Adzuna",
       "posted": "2026-12-17T16:04:12Z"
     },
@@ -53,7 +53,7 @@
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5987237567?utm_medium=api&utm_source=1bc3321f",
       "score": 72,
-      "reason": "Defence communications systems engineer with strong salary, though contract and may suit more experienced engineers.",
+      "reason": "Defence communications systems engineer, strong sector fit and salary well above floor; contract role",
       "source": "Adzuna",
       "posted": "2026-12-03T15:12:48Z"
     },
@@ -65,36 +65,10 @@
       "salaryEstimated": true,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/5963140972?utm_medium=api&utm_source=1bc3321f",
-      "score": 66,
-      "reason": "Defence systems engineering with C4i ICT/mission systems focus, moderate comms relevance.",
+      "score": 62,
+      "reason": "Defence systems engineering at C4i with ICT/mission-critical comms focus; level unstated",
       "source": "Adzuna",
       "posted": "2026-11-13T00:13:22Z"
-    },
-    {
-      "title": "Systems Engineer",
-      "company": "Leidos",
-      "location": "Melbourne, Melbourne Region",
-      "salary": "~$120–150k",
-      "salaryEstimated": true,
-      "experience": null,
-      "url": "https://www.adzuna.com.au/details/5985724855?utm_medium=api&utm_source=1bc3321f",
-      "score": 62,
-      "reason": "Defence/national security systems engineer at Leidos, mission systems link; clearance required.",
-      "source": "Adzuna",
-      "posted": "2026-12-02T15:59:28Z"
-    },
-    {
-      "title": "Systems Engineer",
-      "company": "BAE Systems",
-      "location": "Melbourne, Melbourne Region",
-      "salary": "~$120–150k",
-      "salaryEstimated": true,
-      "experience": null,
-      "url": "https://www.adzuna.com.au/details/5975691526?utm_medium=api&utm_source=1bc3321f",
-      "score": 58,
-      "reason": "BAE Systems defence systems engineer, mission systems relevance, Melbourne option.",
-      "source": "Adzuna",
-      "posted": "2026-11-23T13:56:30Z"
     },
     {
       "title": "Senior Systems Engineer",
@@ -104,36 +78,36 @@
       "salaryEstimated": true,
       "experience": null,
       "url": "https://www.adzuna.com.au/details/6005352221?utm_medium=api&utm_source=1bc3321f",
-      "score": 52,
-      "reason": "Thales senior systems engineer in defence sector; seniority may be a stretch but plausible.",
+      "score": 58,
+      "reason": "Senior systems engineer at Thales (defence/mission systems); may suit ~5 years, experience unconfirmed",
       "source": "Adzuna",
       "posted": "2026-12-16T06:16:02Z"
+    },
+    {
+      "title": "Systems Engineer",
+      "company": "BAE Systems",
+      "location": "Melbourne, Melbourne Region",
+      "salary": "~$120–150k",
+      "salaryEstimated": true,
+      "experience": null,
+      "url": "https://www.adzuna.com.au/details/5975691526?utm_medium=api&utm_source=1bc3321f",
+      "score": 50,
+      "reason": "Defence systems engineer at BAE Systems, mission-systems relevance but less explicit RF/comms",
+      "source": "Adzuna",
+      "posted": "2026-11-23T13:56:30Z"
     },
     {
       "title": "ICT Systems Engineer",
       "company": "BAE Systems",
       "location": "Melbourne, Melbourne Region",
-      "salary": "~$115–145k",
-      "salaryEstimated": true,
-      "experience": null,
-      "url": "https://www.adzuna.com.au/details/5982941954?utm_medium=api&utm_source=1bc3321f",
-      "score": 48,
-      "reason": "BAE ICT systems engineer in defence; more IT-leaning but defence comms adjacent.",
-      "source": "Adzuna",
-      "posted": "2026-11-30T13:58:34Z"
-    },
-    {
-      "title": "Systems Engineer",
-      "company": "Trinzic",
-      "location": "Melbourne, Melbourne Region",
       "salary": "~$115–140k",
       "salaryEstimated": true,
       "experience": null,
-      "url": "https://www.adzuna.com.au/details/5996978941?utm_medium=api&utm_source=1bc3321f",
+      "url": "https://www.adzuna.com.au/details/5982941954?utm_medium=api&utm_source=1bc3321f",
       "score": 42,
-      "reason": "KBR/Trinzic systems engineer, defence-type consultancy with unclear comms link.",
+      "reason": "ICT systems engineer in defence context; more IT-leaning, weaker RF link",
       "source": "Adzuna",
-      "posted": "2026-12-10T16:02:24Z"
+      "posted": "2026-11-30T13:58:34Z"
     }
   ]
 }
